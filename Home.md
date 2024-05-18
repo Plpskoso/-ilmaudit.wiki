@@ -1,0 +1,2 @@
+Welcome to the -ilmaudit wiki!
+Wiki quand vous rentre dans le des chance d avoir des œil sont œil électriques 10%,œil maléfique 10%,œil teleportation 10%,œil résistant 10%,œil mort 10%,œil force 60%)chaque œil apporte des pouvoirs supplémentaire à votre joueur les œil à 4 version la version 1 à 4 chaque version apporte une pouvoirs supplémentaire 
