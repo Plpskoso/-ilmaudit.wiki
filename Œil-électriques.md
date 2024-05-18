@@ -1,0 +1,1 @@
+L œil électriques en version 1 apporte ×0,5 de vitesse, version 2 apporte ×1.3,aussi une réduction par course de  5% la version 3 apporte ×5 de vitesse, réduction de course de 10%et par attaquant la version 4 apporte x60 de vitesse chaque dash une tornade électrique les attaquant se recharge plus rapidement ×3 les stade son amélioration de tous 
